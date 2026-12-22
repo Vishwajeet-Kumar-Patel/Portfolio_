@@ -6,6 +6,32 @@ import { ArrowUpRight, Github } from 'lucide-react';
 
 const projects = [
   {
+    title: 'Distributed Rate Limiter',
+    description:
+      'A Java rate-limiting platform with framework-independent algorithms, Redis Lua enforcement, a Spring Boot starter, and a management control plane.',
+    highlights: [
+      'Token bucket, weighted sliding window, and leaky bucket algorithms',
+      'Atomic Redis Lua scripts with in-memory fallback and fail-open controls',
+      'Spring Boot annotations, AOP interception, HTTP 429 responses, and Micrometer metrics',
+    ],
+    techStack: ['Java 25', 'Spring Boot', 'Redis', 'PostgreSQL', 'React', 'Docker', 'Prometheus'],
+    githubLink: 'https://github.com/Vishwajeet-Kumar-Patel/Rate-Limiter',
+    caseStudyLink: '/projects/distributed-rate-limiter',
+  },
+  {
+    title: 'Feature Flag Platform',
+    description:
+      'A Java feature-management MVP that separates tenant-safe configuration management from framework-free local flag evaluation.',
+    highlights: [
+      'Versioned PostgreSQL publishing, immutable snapshots, audit events, and outbox records',
+      'Typed rule evaluation with segments and deterministic SHA-256 percentage rollout',
+      'Argon2/JWT authentication, scoped SDK credentials, and a React management dashboard',
+    ],
+    techStack: ['Java 21', 'Spring Boot', 'PostgreSQL', 'React', 'Vite', 'Docker', 'Redis'],
+    githubLink: 'https://github.com/Vishwajeet-Kumar-Patel/Feature_Flag_Platform',
+    caseStudyLink: '/projects/feature-flag-platform',
+  },
+  {
     title: 'Distributed Job Scheduler',
     description:
       'A distributed scheduling backend for reliable job execution across multiple service instances.',
